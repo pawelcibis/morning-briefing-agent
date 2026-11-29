@@ -1,34 +1,64 @@
 {
-  "target_date": "2026-11-29",
+  "target_date": "2026-11-30",
   "blocks": {
-    "baby": null,
+    "baby": {
+      "location": {
+        "postcode": 8400,
+        "city": "Winterthur"
+      },
+      "date": "Monday, 30 November 2026",
+      "weekday": "Mon",
+      "baby_age_months": 10.8,
+      "drop_off": {
+        "time": "08:00",
+        "temp_c": 2.9,
+        "wind_ms": 0.5,
+        "wind_dir": "SE",
+        "rain_pct": 10,
+        "cloud_label": "Overcast"
+      },
+      "pick_up": {
+        "time": "16:15",
+        "temp_c": 5.8,
+        "wind_ms": 1.8,
+        "wind_dir": "NE",
+        "rain_pct": 0,
+        "cloud_label": "Overcast"
+      },
+      "alerts": [],
+      "clothing": {
+        "outfit": "Long-sleeved bodysuit, warm padded suit, and hat",
+        "pushchair_extras": "",
+        "pick_up_note": ""
+      }
+    },
     "cycling": {
       "location": "Zurich 8001",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "slots": [
         {
           "time": "06:30",
-          "temp_c": -1.5,
-          "wind_ms": 0.7,
+          "temp_c": 3.6,
+          "wind_ms": 0.5,
           "wind_dir": "NNE",
-          "rain_pct": 0,
-          "cloud_pct": 31,
-          "cloud_label": "Partially sunny"
+          "rain_pct": 18,
+          "cloud_pct": 100,
+          "cloud_label": "Overcast"
         },
         {
           "time": "16:30",
-          "temp_c": 3.4,
-          "wind_ms": 0.8,
-          "wind_dir": "ESE",
-          "rain_pct": 3,
-          "cloud_pct": 97,
-          "cloud_label": "Overcast"
+          "temp_c": 6.6,
+          "wind_ms": 2.0,
+          "wind_dir": "NNE",
+          "rain_pct": 0,
+          "cloud_pct": 77,
+          "cloud_label": "Mostly cloudy"
         }
       ],
       "alerts": [],
       "clothing": {
-        "wear": "underpants, warm socks, warm long pants, long sleeve shirt, cycling pants, cycling short shirt, thick winter jacket, bandana, warm hat, the warmest gloves, warm shoe covers",
-        "pack": "light socks, warm gloves"
+        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, warm gloves",
+        "pack": "medium long gloves"
       }
     },
     "running": {
@@ -36,19 +66,19 @@
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Sunday, 29 November 2026",
+      "date": "Monday, 30 November 2026",
       "slot": {
         "time": "07:00",
-        "temp_c": -2.1,
-        "wind_ms": 0.64,
-        "wind_dir": "NE",
-        "rain_pct": 0,
+        "temp_c": 2.9,
+        "wind_ms": 0.2,
+        "wind_dir": "E",
+        "rain_pct": 18,
         "cloud_label": "Overcast"
       },
       "alerts": [],
       "clothing": {
-        "dry": "long-sleeved warm top, long pants, standard socks, warm hat, light gloves",
-        "wet": "very warm long-sleeved top (replaces: warm long-sleeved top)",
+        "dry": "long-sleeved top, long pants, standard socks",
+        "wet": "warm hat, light gloves, warm long-sleeved top (replaces: long-sleeved top)",
         "wet_active": false
       }
     },
@@ -58,14 +88,14 @@
         "city": "Thalwil",
         "lake": "zurich"
       },
-      "date": "Sunday, 29 November 2026",
+      "date": "Monday, 30 November 2026",
       "swim_time": "07:00",
-      "water_temp_c": 11.9,
+      "water_temp_c": 11.8,
       "air": {
-        "temp_c": -0.7,
-        "wind_ms": 0.41,
-        "wind_dir": "WNW",
-        "rain_pct": 0,
+        "temp_c": 3.6,
+        "wind_ms": 0.57,
+        "wind_dir": "NW",
+        "rain_pct": 8,
         "cloud_label": "Overcast"
       }
     },
