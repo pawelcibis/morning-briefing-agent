@@ -1,34 +1,34 @@
 {
-  "target_date": "2026-12-19",
+  "target_date": "2026-12-20",
   "blocks": {
     "baby": null,
     "cycling": {
       "location": "Zurich 8001",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "slots": [
         {
           "time": "06:30",
-          "temp_c": 4.2,
-          "wind_ms": 1.2,
-          "wind_dir": "ESE",
-          "rain_pct": 0,
+          "temp_c": 5.7,
+          "wind_ms": 0.6,
+          "wind_dir": "SSW",
+          "rain_pct": 85,
           "cloud_pct": 100,
           "cloud_label": "Overcast"
         },
         {
           "time": "16:30",
-          "temp_c": 6.1,
-          "wind_ms": 1.1,
-          "wind_dir": "NE",
-          "rain_pct": 58,
-          "cloud_pct": 100,
+          "temp_c": 6.9,
+          "wind_ms": 0.5,
+          "wind_dir": "ESE",
+          "rain_pct": 20,
+          "cloud_pct": 95,
           "cloud_label": "Overcast"
         }
       ],
       "alerts": [],
       "clothing": {
-        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, warm gloves",
-        "pack": "medium long gloves, rain jacket"
+        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, medium long gloves",
+        "pack": "nothing"
       }
     },
     "running": {
@@ -36,40 +36,24 @@
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Saturday, 19 December 2026",
+      "date": "Sunday, 20 December 2026",
       "slot": {
         "time": "07:00",
-        "temp_c": 1.7,
-        "wind_ms": 1.0,
-        "wind_dir": "S",
-        "rain_pct": 0,
+        "temp_c": 5.2,
+        "wind_ms": 0.73,
+        "wind_dir": "SSE",
+        "rain_pct": 78,
         "cloud_label": "Overcast"
       },
       "alerts": [],
       "clothing": {
-        "dry": "long-sleeved top, long pants, standard socks",
-        "wet": "warm hat, light gloves, warm long-sleeved top (replaces: long-sleeved top)",
-        "wet_active": false
+        "dry": "long-sleeved top, shorts, standard socks",
+        "wet": "cap",
+        "wet_active": true
       }
     },
     "swimming": null,
-    "stocks": {
-      "tickers": [
-        {
-          "ticker": "KRU",
-          "exchange": "WSE",
-          "currency": "PLN",
-          "date": "2026-12-18",
-          "close": 319.5,
-          "prev_close": 315.3,
-          "change_pct": 1.33,
-          "shares": 3109,
-          "portfolio_value": 993325.5,
-          "portfolio_change": 13057.8,
-          "error": null
-        }
-      ]
-    },
+    "stocks": null,
     "wednesday_event": null,
     "holiday_weather": null,
     "holiday_baby": null,
