@@ -1,64 +1,34 @@
 {
-  "target_date": "2026-12-29",
+  "target_date": "2026-12-30",
   "blocks": {
-    "baby": {
-      "location": {
-        "postcode": 8400,
-        "city": "Winterthur"
-      },
-      "date": "Tuesday, 29 December 2026",
-      "weekday": "Tue",
-      "baby_age_months": 11.8,
-      "drop_off": {
-        "time": "08:00",
-        "temp_c": 5.6,
-        "wind_ms": 1.3,
-        "wind_dir": "SSW",
-        "rain_pct": 0,
-        "cloud_label": "Overcast"
-      },
-      "pick_up": {
-        "time": "16:15",
-        "temp_c": 7.9,
-        "wind_ms": 2.26,
-        "wind_dir": "WNW",
-        "rain_pct": 3,
-        "cloud_label": "Overcast"
-      },
-      "alerts": [],
-      "clothing": {
-        "outfit": "Long-sleeved bodysuit, warm fleece suit, and socks",
-        "pushchair_extras": "",
-        "pick_up_note": ""
-      }
-    },
+    "baby": null,
     "cycling": {
       "location": "Zurich 8001",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "slots": [
         {
           "time": "06:30",
-          "temp_c": 6.7,
-          "wind_ms": 0.7,
-          "wind_dir": "SSW",
-          "rain_pct": 3,
+          "temp_c": 3.6,
+          "wind_ms": 0.4,
+          "wind_dir": "SE",
+          "rain_pct": 0,
           "cloud_pct": 100,
           "cloud_label": "Overcast"
         },
         {
           "time": "16:30",
-          "temp_c": 8.7,
-          "wind_ms": 1.8,
-          "wind_dir": "W",
-          "rain_pct": 8,
-          "cloud_pct": 84,
+          "temp_c": 7.9,
+          "wind_ms": 0.8,
+          "wind_dir": "ESE",
+          "rain_pct": 0,
+          "cloud_pct": 100,
           "cloud_label": "Overcast"
         }
       ],
       "alerts": [],
       "clothing": {
-        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, medium long gloves",
-        "pack": "nothing"
+        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, warm gloves",
+        "pack": "medium long gloves"
       }
     },
     "running": {
@@ -66,19 +36,19 @@
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Tuesday, 29 December 2026",
+      "date": "Wednesday, 30 December 2026",
       "slot": {
         "time": "07:00",
-        "temp_c": 5.8,
-        "wind_ms": 1.39,
+        "temp_c": 0.9,
+        "wind_ms": 1.04,
         "wind_dir": "SSW",
         "rain_pct": 0,
         "cloud_label": "Overcast"
       },
       "alerts": [],
       "clothing": {
-        "dry": "long-sleeved top, shorts, standard socks",
-        "wet": "cap",
+        "dry": "long-sleeved top, long pants, standard socks",
+        "wet": "warm hat, light gloves, warm long-sleeved top (replaces: long-sleeved top)",
         "wet_active": false
       }
     },
@@ -89,13 +59,13 @@
           "ticker": "KRU",
           "exchange": "WSE",
           "currency": "PLN",
-          "date": "2026-12-28",
-          "close": 339.9,
-          "prev_close": 327.1,
-          "change_pct": 3.91,
+          "date": "2026-12-29",
+          "close": 343.8,
+          "prev_close": 339.9,
+          "change_pct": 1.15,
           "shares": 3109,
-          "portfolio_value": 1056749.1,
-          "portfolio_change": 39795.2,
+          "portfolio_value": 1068874.2,
+          "portfolio_change": 12125.1,
           "error": null
         }
       ]
