@@ -1,66 +1,66 @@
 {
-  "target_date": "2026-12-31",
+  "target_date": "2027-01-01",
   "blocks": {
     "baby": {
       "location": {
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Thursday, 31 December 2026",
-      "weekday": "Thu",
-      "baby_age_months": 11.8,
+      "date": "Friday, 01 January 2027",
+      "weekday": "Fri",
+      "baby_age_months": 11.9,
       "drop_off": {
         "time": "08:00",
-        "temp_c": 6.1,
-        "wind_ms": 2.22,
+        "temp_c": 2.6,
+        "wind_ms": 4.14,
         "wind_dir": "SW",
-        "rain_pct": 98,
-        "cloud_label": "Overcast"
+        "rain_pct": 10,
+        "cloud_label": "Mostly cloudy"
       },
       "pick_up": {
         "time": "16:15",
-        "temp_c": 5.7,
-        "wind_ms": 3.58,
-        "wind_dir": "WSW",
-        "rain_pct": 3,
-        "cloud_label": "Sunny"
+        "temp_c": 4.5,
+        "wind_ms": 2.44,
+        "wind_dir": "SSW",
+        "rain_pct": 83,
+        "cloud_label": "Overcast"
       },
       "alerts": [
-        "Rain likely 09:00\u201313:00 (peak 88%)"
+        "Rain likely 16:00\u201316:00 (peak 83%)"
       ],
       "clothing": {
-        "outfit": "Warm baby suit or fleece-lined snowsuit with hat and mittens",
-        "pushchair_extras": "Add rain cover",
+        "outfit": "Warm fleece suit or padded snowsuit",
+        "pushchair_extras": "",
         "pick_up_note": ""
       }
     },
     "cycling": {
       "location": "Zurich 8001",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "slots": [
         {
           "time": "06:30",
-          "temp_c": 7.3,
-          "wind_ms": 3.1,
-          "wind_dir": "SSW",
-          "rain_pct": 98,
+          "temp_c": 3.3,
+          "wind_ms": 4.0,
+          "wind_dir": "SW",
+          "rain_pct": 75,
           "cloud_pct": 100,
           "cloud_label": "Overcast"
         },
         {
           "time": "16:30",
-          "temp_c": 6.3,
-          "wind_ms": 4.0,
-          "wind_dir": "WSW",
-          "rain_pct": 10,
-          "cloud_pct": 7,
-          "cloud_label": "Sunny"
+          "temp_c": 5.4,
+          "wind_ms": 2.4,
+          "wind_dir": "SSW",
+          "rain_pct": 78,
+          "cloud_pct": 100,
+          "cloud_label": "Overcast"
         }
       ],
       "alerts": [],
       "clothing": {
-        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, medium long gloves",
-        "pack": "nothing"
+        "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, warm gloves",
+        "pack": "medium long gloves"
       }
     },
     "running": {
@@ -68,19 +68,19 @@
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Thursday, 31 December 2026",
+      "date": "Friday, 01 January 2027",
       "slot": {
         "time": "07:00",
-        "temp_c": 6.2,
-        "wind_ms": 2.69,
-        "wind_dir": "SSW",
-        "rain_pct": 100,
+        "temp_c": 2.6,
+        "wind_ms": 3.96,
+        "wind_dir": "SW",
+        "rain_pct": 53,
         "cloud_label": "Overcast"
       },
       "alerts": [],
       "clothing": {
-        "dry": "long-sleeved top, shorts, standard socks",
-        "wet": "cap",
+        "dry": "long-sleeved top, long pants, standard socks",
+        "wet": "warm hat, light gloves, warm long-sleeved top (replaces: long-sleeved top)",
         "wet_active": true
       }
     },
