@@ -1,58 +1,26 @@
 {
-  "target_date": "2027-01-01",
+  "target_date": "2027-01-02",
   "blocks": {
-    "baby": {
-      "location": {
-        "postcode": 8400,
-        "city": "Winterthur"
-      },
-      "date": "Friday, 01 January 2027",
-      "weekday": "Fri",
-      "baby_age_months": 11.9,
-      "drop_off": {
-        "time": "08:00",
-        "temp_c": 2.6,
-        "wind_ms": 4.14,
-        "wind_dir": "SW",
-        "rain_pct": 10,
-        "cloud_label": "Mostly cloudy"
-      },
-      "pick_up": {
-        "time": "16:15",
-        "temp_c": 4.5,
-        "wind_ms": 2.44,
-        "wind_dir": "SSW",
-        "rain_pct": 83,
-        "cloud_label": "Overcast"
-      },
-      "alerts": [
-        "Rain likely 16:00\u201316:00 (peak 83%)"
-      ],
-      "clothing": {
-        "outfit": "Warm fleece suit or padded snowsuit",
-        "pushchair_extras": "",
-        "pick_up_note": ""
-      }
-    },
+    "baby": null,
     "cycling": {
       "location": "Zurich 8001",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "slots": [
         {
           "time": "06:30",
-          "temp_c": 3.3,
-          "wind_ms": 4.0,
+          "temp_c": 3.2,
+          "wind_ms": 1.6,
           "wind_dir": "SW",
-          "rain_pct": 75,
+          "rain_pct": 3,
           "cloud_pct": 100,
           "cloud_label": "Overcast"
         },
         {
           "time": "16:30",
-          "temp_c": 5.4,
-          "wind_ms": 2.4,
+          "temp_c": 3.7,
+          "wind_ms": 1.5,
           "wind_dir": "SSW",
-          "rain_pct": 78,
+          "rain_pct": 50,
           "cloud_pct": 100,
           "cloud_label": "Overcast"
         }
@@ -60,7 +28,7 @@
       "alerts": [],
       "clothing": {
         "wear": "underpants, light socks, long pants, long sleeve shirt, cycling pants, cycling short shirt, medium jacket, bandana, warm hat, warm gloves",
-        "pack": "medium long gloves"
+        "pack": "rain jacket"
       }
     },
     "running": {
@@ -68,20 +36,20 @@
         "postcode": 8400,
         "city": "Winterthur"
       },
-      "date": "Friday, 01 January 2027",
+      "date": "Saturday, 02 January 2027",
       "slot": {
         "time": "07:00",
-        "temp_c": 2.6,
-        "wind_ms": 3.96,
-        "wind_dir": "SW",
-        "rain_pct": 53,
+        "temp_c": 2.1,
+        "wind_ms": 2.28,
+        "wind_dir": "WSW",
+        "rain_pct": 0,
         "cloud_label": "Overcast"
       },
       "alerts": [],
       "clothing": {
         "dry": "long-sleeved top, long pants, standard socks",
         "wet": "warm hat, light gloves, warm long-sleeved top (replaces: long-sleeved top)",
-        "wet_active": true
+        "wet_active": false
       }
     },
     "swimming": null,
